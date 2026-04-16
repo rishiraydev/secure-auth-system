@@ -1,0 +1,30 @@
+# Ignore configuration file with sensitive credentials
+config.php
+
+# Ignore Composer dependencies
+/vendor/
+composer.phar
+
+# Ignore Environment Files
+.env
+.env.local
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Ignore IDE / Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore logs
+error_log
+*.log
